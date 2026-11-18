@@ -10,14 +10,18 @@ herdr = "latest"
 jj = "latest"
 jjui = "latest"
 jq = "latest"
+lazydocker = "latest"
 ripgrep = "latest"
 starship = "latest"
+xh = "latest"
 yazi = "latest"
+yq = "latest"
 zoxide = "latest"
 
 [shell_alias]
 ".." = "cd .."
 "..." = "cd ../.."
+"hxf" = "hx $(fzf)"
 
 [settings.write_targets]
 tools = "~/.config/mise/config.local.toml"
