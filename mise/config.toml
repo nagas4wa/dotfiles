@@ -26,7 +26,6 @@ VISUAL = "hx"
 # Navigation
 ".." = "cd .."
 "..." = "cd ../.."
-gq = '''cd "$(ghq list -p | fzf --preview 'eza -la --color=always {}' || echo .)"'''
 # Files
 eza = "eza --icons --group-directories-first"
 ls = "eza"
