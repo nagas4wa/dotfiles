@@ -18,10 +18,39 @@ yazi = "latest"
 yq = "latest"
 zoxide = "latest"
 
+[env]
+EDITOR = "hx"
+VISUAL = "hx"
+
 [shell_alias]
+# Navigation
 ".." = "cd .."
 "..." = "cd ../.."
-"hxf" = "hx $(fzf)"
+gq = '''cd "$(ghq list -p | fzf --preview 'eza -la --color=always {}' || echo .)"'''
+# Files
+eza = "eza --icons --group-directories-first"
+ls = "eza"
+ll = "eza -lh"
+la = "eza -lah"
+lt = "eza --tree --level=2"
+hxf = "fd --type f --hidden --exclude .git --exclude .jj --print0 | fzf --read0 --preview 'bat --color=always --style=numbers --line-range=:300 -- {}' --bind 'enter:become(hx -- {})'"
+# Version control
+g = "git"
+j = "jj"
+js = "jj status"
+jl = "jj log"
+jd = "jj diff"
+jn = "jj new"
+jui = "jjui"
+# Docker
+d = "docker"
+dc = "docker compose"
+lzd = "lazydocker"
+# mise
+mt = "mise tasks"
+mr = "mise run"
+ml = "mise list"
+mlg = "mise list -g"
 
 [settings.write_targets]
 tools = "~/.config/mise/config.local.toml"

@@ -1,4 +1,5 @@
 [dotfiles]
 "~/.config/mise/config.toml" = { source = "mise/config.toml" }
 "~/.config/herdr/config.toml" = { source = "herdr/config.toml" }
+"~/.config/helix/config.toml" = { source = "helix/config.toml" }
 
