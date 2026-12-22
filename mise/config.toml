@@ -32,7 +32,6 @@ ls = "eza"
 ll = "eza -lh"
 la = "eza -lah"
 lt = "eza --tree --level=2"
-hxf = "fd --type f --hidden --exclude .git --exclude .jj --print0 | fzf --read0 --preview 'bat --color=always --style=numbers --line-range=:300 -- {}' --bind 'enter:become(hx -- {})'"
 # Version control
 g = "git"
 j = "jj"
@@ -53,4 +52,3 @@ mlg = "mise list -g"
 
 [settings.write_targets]
 tools = "~/.config/mise/config.local.toml"
-
